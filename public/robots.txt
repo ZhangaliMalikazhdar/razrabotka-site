@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or private pages if you have any
+# Disallow: /admin/
+
+Sitemap: https://razrabotka-site.zhako.kz/sitemap.xml

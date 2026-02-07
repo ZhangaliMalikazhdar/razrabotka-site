@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:i18n="http://www.google.com/schemas/sitemap-mobile/1.0">
+  <!-- Russian Pages -->
+  <url>
+    <loc>https://razrabotka-site.zhako.kz/ru/</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <i18n:loc hreflang="ru" href="https://your-domain.com/ru/"/>
+    <i18n:loc hreflang="kz" href="https://your-domain.com/kz/"/>
+  </url>
+  <url>
+    <loc>https://razrabotka-site.zhako.kz/ru/websites</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://razrabotka-site.zhako.kz/ru/telegram-bots</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://razrabotka-site.zhako.kz/ru/scripts</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://razrabotka-site.zhako.kz/ru/robots</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Kazakh Pages -->
+  <url>
+    <loc>https://razrabotka-site.zhako.kz/kz/</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <i18n:loc hreflang="ru" href="https://razrabotka-site.zhako.kz/ru/"/>
+    <i18n:loc hreflang="kz" href="https://razrabotka-site.zhako.kz/kz/"/>
+  </url>
+  <url>
+    <loc>https://razrabotka-site.zhako.kz/kz/websites</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://razrabotka-site.zhako.kz/kz/telegram-bots</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://razrabotka-site.zhako.kz/kz/scripts</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://razrabotka-site.zhako.kz/kz/robots</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

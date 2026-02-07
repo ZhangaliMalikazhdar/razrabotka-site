@@ -1,0 +1,147 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ServiceCard from '../../components/ServiceCard.astro';
+---
+
+<Layout 
+  title="IT Разработки - Главная" 
+  lang="ru"
+  keywords="веб разработка, создание сайтов, Telegram боты, скрипты, робототехника, IT услуги, программирование"
+  description="IT Разработки - полный спектр услуг по веб-разработке, создании Telegram ботов, скриптах и робототехнике"
+>
+  <h1>Добро пожаловать в IT Разработки</h1>
+  <p style="font-size: 1.1rem; color: #333; max-width: 800px; text-align: center; margin: 0 auto;">
+    Мы предоставляем полный спектр услуг в области разработки программного
+    обеспечения: создание веб-сайтов, разработку Telegram ботов, написание
+    скриптов и создание робототехники.
+  </p>
+
+  <div class="scroll-section">
+    <div class="scroll-content">
+      <div class="scroll-icon">─</div>
+      <h2>Наши Услуги</h2>
+      <p>Полный спектр IT решений для вашего бизнеса</p>
+      <div class="divider"></div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <ServiceCard 
+      icon="/logo-websites.svg"
+      title="Создание Сайтов"
+      description="Профессиональная разработка современных веб-сайтов с использованием последних технологий и лучших практик."
+    >
+      <a href="/ru/websites">Узнать больше →</a>
+    </ServiceCard>
+
+    <ServiceCard 
+      icon="/logo-bots.svg"
+      title="Telegram Боты"
+      description="Создание умных и функциональных Telegram ботов для автоматизации ваших задач и повышения продаж."
+    >
+      <a href="/ru/telegram-bots">Узнать больше →</a>
+    </ServiceCard>
+
+    <ServiceCard 
+      icon="/logo-scripts.svg"
+      title="Скрипты"
+      description="Разработка специализированных скриптов для автоматизации процессов и решения сложных задач."
+    >
+      <a href="/ru/scripts">Узнать больше →</a>
+    </ServiceCard>
+
+    <ServiceCard 
+      icon="/logo-robots.svg"
+      title="Робототехника"
+      description="Проектирование и разработка робототехнических систем для промышленности и исследований."
+    >
+      <a href="/ru/robots">Узнать больше →</a>
+    </ServiceCard>
+  </div>
+
+  <div class="content" style="margin-top: 3rem;">
+    <h2>Почему выбирают нас?</h2>
+    <ul>
+      <li>Опытная команда разработчиков с многолетним опытом</li>
+      <li>Индивидуальный подход к каждому проекту</li>
+      <li>Современные технологии и инструменты</li>
+      <li>Оперативно и качественно</li>
+      <li>Полная поддержка после завершения проекта</li>
+    </ul>
+  </div>
+
+  <div class="scroll-section">
+    <div class="scroll-content">
+      <div class="scroll-icon">▶</div>
+      <h2>Веб-сайты</h2>
+      <p>Создание современных, функциональных веб-сайтов, которые привлекают клиентов и генерируют прибыль</p>
+      <ul class="feature-list">
+        <li>✓ Корпоративные сайты</li>
+        <li>✓ E-commerce магазины</li>
+        <li>✓ Landing pages</li>
+        <li>✓ Портфолио и порталы</li>
+        <li>✓ SEO оптимизация</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="scroll-section">
+    <div class="scroll-content">
+      <div class="scroll-icon">○</div>
+      <h2>Telegram Боты</h2>
+      <p>Автоматизация бизнес-процессов и повышение продаж с помощью умных Telegram ботов</p>
+      <ul class="feature-list">
+        <li>✓ Информационные боты</li>
+        <li>✓ Торговые боты</li>
+        <li>✓ Боты поддержки</li>
+        <li>✓ Аналитические боты</li>
+        <li>✓ Интеграция с API</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="scroll-section">
+    <div class="scroll-content">
+      <div class="scroll-icon">≡</div>
+      <h2>Скрипты</h2>
+      <p>Специализированные скрипты для автоматизации, парсинга и обработки данных</p>
+      <ul class="feature-list">
+        <li>✓ Web scraping</li>
+        <li>✓ Синхронизация данных</li>
+        <li>✓ Обработка больших объёмов</li>
+        <li>✓ Системные скрипты</li>
+        <li>✓ Интеграция систем</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="scroll-section">
+    <div class="scroll-content">
+      <div class="scroll-icon">⬢</div>
+      <h2>Робототехника</h2>
+      <p>Проектирование и разработка робототехнических систем для промышленности и исследований</p>
+      <ul class="feature-list">
+        <li>✓ Промышленные роботы</li>
+        <li>✓ Мобильные роботы</li>
+        <li>✓ Дроны и БПЛА</li>
+        <li>✓ IoT системы</li>
+        <li>✓ Микроконтроллеры</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="scroll-section">
+    <div class="scroll-content">
+      <div class="scroll-icon">★</div>
+      <h2>Готовы начать?</h2>
+      <p>Свяжитесь с нами прямо сейчас и получите бесплатную консультацию по вашему проекту</p>
+      <div class="divider"></div>
+    </div>
+  </div>
+</Layout>
+
+<style>
+  p {
+    margin-bottom: 1rem;
+  }
+</style>
